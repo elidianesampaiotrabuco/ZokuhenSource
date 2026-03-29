@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{5DB130A2-DDB0-4853-8801-8E7C3F61F438}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ZokuhenBBP</RootNamespace>
+    <AssemblyName>ZokuhenBBP</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony" />
+    <Reference Include="Assembly-CSharp" />
+    <Reference Include="BepInEx" />
+    <Reference Include="GemuEngine" />
+    <Reference Include="MTM101BaldAPI" />
+    <Reference Include="Unity.TextMeshPro" />
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.InputLegacyModule" />
+    <Reference Include="UnityEngine.PhysicsModule" />
+    <Reference Include="UnityEngine.UI" />
+    <Reference Include="UnityEngine.UIModule" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddChallengeLevels.cs" />
+    <Compile Include="BigDoor.cs" />
+    <Compile Include="Crater.cs" />
+    <Compile Include="CraterBuilder.cs" />
+    <Compile Include="DuctHoleBuilder.cs" />
+    <Compile Include="DustCloudsBuilder.cs" />
+    <Compile Include="ElectricSpark.cs" />
+    <Compile Include="ExplosiveSign.cs" />
+    <Compile Include="Fireball.cs" />
+    <Compile Include="HallDust.cs" />
+    <Compile Include="HomerGrapple.cs" />
+    <Compile Include="ItemDegarbager.cs" />
+    <Compile Include="ITM_BBCrowbar.cs" />
+    <Compile Include="MLampBuilder.cs" />
+    <Compile Include="MysteryLamp.cs" />
+    <Compile Include="NpcMayhemManager.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SandstormEvent.cs" />
+    <Compile Include="SignBuilder.cs" />
+    <Compile Include="SparkHotspot.cs" />
+    <Compile Include="SpriteRotator360.cs" />
+    <Compile Include="Survey_InputField.cs" />
+    <Compile Include="TeleportationalDoor.cs" />
+    <Compile Include="TpDoorBuilder.cs" />
+    <Compile Include="TPDoorNPC.cs" />
+    <Compile Include="ZappieAffector.cs" />
+    <Compile Include="ZokuhenModpack\CellFunctions.cs" />
+    <Compile Include="ZokuhenModpack\DoodooFunctions.cs" />
+    <Compile Include="ZokuhenModpack\EmptyClass.cs" />
+    <Compile Include="ZokuhenModpack\LayerStuffs.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Aaron.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\AaronItemHotspot.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Aaron_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Aaron_Wander.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Blano.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Blooper.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Blooper_Awaiting.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Blooper_Popout.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Blooper_Starting.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Blooper_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\BowlingNPC.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Bowling_Idle.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Bowling_Rolling.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Bowling_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Forgotten.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Forgotten_Charging.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Forgotten_Sleepy.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Forgotten_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Glerp.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Glerp_Floating.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Glerp_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Homer.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Homer_Idle.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Homer_PostCatch.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Homer_Prep.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Homer_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Megan.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\MeganField.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Megan_Chip.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Megan_MagnetMode.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Megan_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Megan_Wandering.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\MrCrate.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\MrCrateItemhotspot.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\MrCrate_Idle.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\MrCrate_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\NachoMan.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\NachoMan_Choose.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\NachoMan_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\NachoMan_Wander.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Nacho_PacketHotSpot.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Plasma.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Plasma_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Plasma_Wander.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Proxy.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Proxy_Fleeing.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Proxy_Idle.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Proxy_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Proxy_Wander.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\RobocamAgain.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Scintilla.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\ScintillaHotSpot.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Scintilla_DefaultState.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Scintilla_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Scribl.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Scribl_Knocked.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Scribl_Mad.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Scribl_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Scribl_Wander.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Shapy.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Shapy_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\Stanlin.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\SurveyGuy.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\SurveyGuy_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\NPCS\SurveyGuy_Wander.cs" />
+    <Compile Include="ZokuhenModpack\Patches\ChallengeComponentPatch.cs" />
+    <Compile Include="ZokuhenModpack\Patches\ChallengeLevelAdditions.cs" />
+    <Compile Include="ZokuhenModpack\Sploingy.cs" />
+    <Compile Include="ZokuhenModpack\Sploingy_StateBase.cs" />
+    <Compile Include="ZokuhenModpack\Sploingy_Wander.cs" />
+    <Compile Include="ZokuhenModpack\ZMP_Extensions.cs" />
+    <Compile Include="ZokuhenModpack\ZokuhenUtils.cs" />
+    <Compile Include="Zokuhen\CustomItems\ITM_Crate.cs" />
+    <Compile Include="Zokuhen\CustomItems\ITM_Gluestick.cs" />
+    <Compile Include="Zokuhen\CustomItems\ITM_Grenade.cs" />
+    <Compile Include="Zokuhen\CustomItems\ITM_Impuse.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
